@@ -7,4 +7,6 @@ add_executable(MA3 main.cpp
         Deck.cpp
         Deck.h
         Card.cpp
-        Card.h)
+        Card.h
+        Hand.cpp
+        Hand.h)
